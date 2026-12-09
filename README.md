@@ -374,4 +374,4 @@ cd relay-worker && npx wrangler deploy
 
 - [qybaihe/botark](https://github.com/qybaihe/botark): Menjadi referensi konsep workbench koneksi langsung protokol asli untuk menyempurnakan kemampuan Muse (Noise + Protobuf), kirim/terima sesi asli Hark, dan pengiriman protokol rich media.
 - [Resinat/Resin](https://github.com/Resinat/Resin): Menjadi referensi desain routing lengket (Sticky Session) gateway pool proxy dan pemisahan sesi `{account}` untuk membangun pool proxy router bawaan 叠号 serta mekanisme failover otomatis.
-- Proyek ini bergabung dengan dan berterima kasih kepada komunitas sumber terbuka [LINUX DO](https://linux.do/), serta dirilis di bawah lisensi [Apache-2.0](LICENSE).
+- Dirilis di bawah lisensi [Apache-2.0](LICENSE). / Released under the [Apache-2.0](LICENSE) license.
