@@ -20,19 +20,9 @@ Repositori ini adalah edisi Bahasa Indonesia dari proyek open-source asli karya 
 
 # 叠号 (Multi-Agent Account Manager)
 
-[![LINUX DO](https://img.shields.io/badge/Community-LINUX%20DO-0064e0?style=flat-square)](https://linux.do/)
-
 > **Catatan Terjemahan & Kredit**  
 > Repositori ini merupakan terjemahan Bahasa Indonesia dari proyek asli **[ldjx7/multi-agent-account-manager](https://github.com/ldjx7/multi-agent-account-manager/)** karena repositori aslinya belum menyediakan dukungan Bahasa Indonesia. Kredit penuh atas pengembangan aplikasi ini diberikan kepada penulis asli ([ldjx7](https://github.com/ldjx7)).
 
-## Gabung Komunitas AI "叠号"
-
-<p>
-  <img src="public/community-qr.jpg" alt="Kode QR Grup QQ 叠号" width="220" />
-  <img src="public/community-wechat-qr.jpg" alt="Kode QR Grup WeChat 叠号" width="220" />
-</p>
-
-> Laporan masalah · Permintaan adaptasi platform AI baru · Diskusi cara pakai multi-akun｜Grup QQ **`1134249277`** · Pindai QR WeChat untuk bergabung · [Grup Telegram](https://t.me/+MvesIGdQFGxiODk9)
 
 Alat isolasi dan peralihan cepat multi-akun asisten AI lintas platform (macOS / Windows / Android / iOS) yang dibangun dengan Tauri 2. Nama aplikasi setelah dipasang adalah **叠号**.
 
